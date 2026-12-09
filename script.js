@@ -1,6 +1,6 @@
 const levelsData = [
   {
-    "name": "Nerscapes",
+    "name": "Nullscapes",
     "world": 11,
     "latam": 1,
     "players": [{ "name": "Theitha", "country": "Panamá" }]
